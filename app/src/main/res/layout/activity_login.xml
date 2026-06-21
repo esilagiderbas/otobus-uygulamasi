@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6F9"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Üst Başlıklar -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Yolculuk Başlıyor"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2F80ED"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lütfen hesabınıza giriş yapın"
+        android:textColor="#828282"
+        android:textSize="14sp"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Giriş Kartı -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        android:layout_marginBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="E-Posta Adresi"
+                android:textSize="12sp"
+                android:textColor="#2F80ED"
+                android:textStyle="bold"/>
+
+            <!-- Java'nın aradığı tam uyumlu etEmail -->
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="16dp"
+                android:hint="ornek@email.com"
+                android:background="@drawable/rounded_edittext"
+                android:inputType="textEmailAddress"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Şifre"
+                android:textSize="12sp"
+                android:textColor="#2F80ED"
+                android:textStyle="bold"/>
+
+            <!-- Java'nın aradığı tam uyumlu etPassword -->
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="24dp"
+                android:hint="••••••••"
+                android:background="@drawable/rounded_edittext"
+                android:inputType="textPassword"
+                android:textSize="14sp"/>
+
+            <!-- Giriş Butonu -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="Giriş Yap"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/rounded_button"
+                app:backgroundTint="@null"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Kayıt Olma Ekranına Geçiş Butonu/Yazısı -->
+    <!-- Java'da büyük ihtimalle tvGoToRegister olarak tanımlıdır -->
+    <TextView
+        android:id="@+id/tvGoToRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hesabınız yok mu? Kayıt Olun"
+        android:textColor="#2F80ED"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:padding="8dp"/>
+</LinearLayout>

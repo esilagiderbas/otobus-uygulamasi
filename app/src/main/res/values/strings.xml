@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">OtobusUygulamasi</string>
+    <string-array name="cities">
+        <item>İstanbul</item>
+        <item>Ankara</item>
+        <item>İzmir</item>
+        <item>Bursa</item>
+        <item>Antalya</item>
+    </string-array>
+</resources>

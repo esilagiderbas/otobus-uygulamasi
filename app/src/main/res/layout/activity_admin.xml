@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛠️ Admin Yönetim Paneli"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#2F80ED"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:elevation="4dp"
+            android:padding="16dp"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+            <TextView
+                android:id="@+id/tvAdminSalesReport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📊 Toplam Günlük Ciro: 0 TL"
+                android:textSize="16sp"
+                android:textColor="#27AE60"
+                android:textStyle="bold"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yeni Sefer Ekle (Tasarım)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"/>
+
+        <EditText
+            android:id="@+id/etAdminFrom"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Kalkış Yeri"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/etAdminTo"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Varış Yeri"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/etAdminDate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Tarih"
+            android:inputType="date"/>
+
+        <EditText
+            android:id="@+id/etAdminTime"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Saat"
+            android:inputType="time"/>
+
+        <EditText
+            android:id="@+id/etAdminPrice"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Bilet Fiyatı"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btnAdminAddVoyage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seferi Kaydet"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sefer Fiyatı Güncelle (Tasarım)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"/>
+
+        <EditText
+            android:id="@+id/etAdminUpdateId"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Güncellenecek Sefer ID"
+            android:inputType="number"/>
+
+        <EditText
+            android:id="@+id/etAdminNewPrice"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Yeni Fiyat"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btnAdminUpdatePrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fiyatı Güncelle"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sefer İptal Et / Sil (Tasarım)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"/>
+
+        <EditText
+            android:id="@+id/etAdminDeleteId"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Silinecek Sefer ID"
+            android:inputType="number"/>
+
+        <Button
+            android:id="@+id/btnAdminDeleteVoyage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seferi Sistemden Sil"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

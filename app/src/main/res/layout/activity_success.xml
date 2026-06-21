@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎉"
+        android:textSize="60sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Biletiniz Onaylandı!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#27AE60"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvSuccessDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Detaylar yükleniyor..."
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginVertical="24dp"/>
+
+    <Button
+        android:id="@+id/btnSuccessHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ana Sayfaya Dön"
+        android:backgroundTint="#2F80ED"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>

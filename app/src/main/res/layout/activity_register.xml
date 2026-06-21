@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yeni Hesap Oluştur"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2F80ED"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hemen üye olun ve biletinizi ayırtın"
+            android:textColor="#828282"
+            android:textSize="14sp"
+            android:layout_marginBottom="24dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Adınız"
+                    android:textSize="12sp"
+                    android:textColor="#2F80ED"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/etRegName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="16dp"
+                    android:hint="Ahmet"
+                    android:inputType="textPersonName"
+                    android:textSize="14sp"
+                    android:background="@drawable/rounded_edittext"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Soyadınız"
+                    android:textSize="12sp"
+                    android:textColor="#2F80ED"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/etRegSurname"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="16dp"
+                    android:hint="Yılmaz"
+                    android:inputType="textPersonName"
+                    android:textSize="14sp"
+                    android:background="@drawable/rounded_edittext"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Telefon Numaranız"
+                    android:textSize="12sp"
+                    android:textColor="#2F80ED"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/etRegPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="16dp"
+                    android:hint="05xx xxx xx xx"
+                    android:inputType="phone"
+                    android:textSize="14sp"
+                    android:background="@drawable/rounded_edittext"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="E-Posta Adresi"
+                    android:textSize="12sp"
+                    android:textColor="#2F80ED"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/etRegEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="16dp"
+                    android:hint="ornek@email.com"
+                    android:inputType="textEmailAddress"
+                    android:textSize="14sp"
+                    android:background="@drawable/rounded_edittext"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Şifre"
+                    android:textSize="12sp"
+                    android:textColor="#2F80ED"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/etRegPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="24dp"
+                    android:hint="••••••••"
+                    android:inputType="textPassword"
+                    android:textSize="14sp"
+                    android:background="@drawable/rounded_edittext"/>
+
+                <Button
+                    android:id="@+id/btnRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:text="Kayıt Ol"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/rounded_button"
+                    app:backgroundTint="@null"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tvGoToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zaten hesabınız var mı? Giriş Yapın"
+            android:textColor="#2F80ED"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_marginBottom="20dp"/>
+    </LinearLayout>
+</ScrollView>
